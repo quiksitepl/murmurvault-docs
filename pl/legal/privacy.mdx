@@ -1,12 +1,12 @@
 ---
 title: "Polityka prywatności"
-description: "Jak murmurvault przetwarza Twoje dane w serwisie internetowym i aplikacji na Androida."
-keywords: ["prywatność", "przechowywanie danych", "Android"]
+description: "Jak murmurvault przetwarza Twoje dane w serwisie internetowym, aplikacji na Androida i aplikacjach na komputer."
+keywords: ["prywatność", "przechowywanie danych", "Android", "komputer", "macOS", "Windows"]
 ---
 
-**Ostatnia aktualizacja: 24 listopada 2026**
+**Ostatnia aktualizacja: 23 grudnia 2026**
 
-Ta polityka dotyczy strony murmurvault i aplikacji na Androida: co zbieramy, po co, dokąd to trafia i jak długo to przechowujemy. murmurvault jest zbudowany tak, że serwer nie może odczytać tego, co trzymasz w swoich sejfach, więc większość tej strony dotyczy tego niewiele, co serwer widzi.
+Ta polityka dotyczy strony murmurvault, aplikacji na Androida oraz aplikacji na komputery z systemem macOS i Windows: co zbieramy, po co, dokąd to trafia i jak długo to przechowujemy. murmurvault jest zbudowany tak, że serwer nie może odczytać tego, co trzymasz w swoich sejfach, więc większość tej strony dotyczy tego niewiele, co serwer widzi.
 
 - **Operator i administrator danych** Patryk Imioła, Poland
 - **Kontakt** [info@murmurvault.com](mailto:info@murmurvault.com)
@@ -42,7 +42,7 @@ Kto co widzi:
 
 ## Aktywność
 
-Abyś mógł wykryć nadużycia, zapisujemy zdarzenia bezpieczeństwa: logowania i nieudane logowania, zmiany hasła, adresu e-mail i uwierzytelniania dwuskładnikowego, zmiany sejfów i kluczy dostępu, otwarte okna odsłaniania, logowania i wylogowania urządzeń mobilnych, prośby o usunięcie konta oraz zmiany w sejfach zespołowych (utworzenie i usunięcie sejfu, wysłanie, anulowanie i przyjęcie zaproszenia, potwierdzenie, zmianę i odebranie dostępu, opuszczenie sejfu, przekazanie własności i wymianę kluczy).
+Abyś mógł wykryć nadużycia, zapisujemy zdarzenia bezpieczeństwa: logowania i nieudane logowania, zmiany hasła, adresu e-mail i uwierzytelniania dwuskładnikowego, zmiany sejfów i kluczy dostępu, otwarte okna odsłaniania, logowania i wylogowania w aplikacjach na telefonach i komputerach, prośby o usunięcie konta oraz zmiany w sejfach zespołowych (utworzenie i usunięcie sejfu, wysłanie, anulowanie i przyjęcie zaproszenia, potwierdzenie, zmianę i odebranie dostępu, opuszczenie sejfu, przekazanie własności i wymianę kluczy).
 
 Każde zdarzenie zawiera czas, adres IP i identyfikator przeglądarki lub aplikacji (user agent), a także szczegóły, takie jak nazwa sejfu lub urządzenia, a przy zmianie adresu e-mail – stary i nowy adres. Zdarzenia sejfów zespołowych zapisują też adres e-mail osoby zaproszonej lub tej, której dostęp się zmienił, a przy przekazaniu własności adresy obu właścicieli. Aktywność właściciela sejfu zespołowego może więc zawierać adresy e-mail osób, które zaprosił lub których dostępem zarządzał. Na tej podstawie wykrywamy też logowania z nowego urządzenia i powiadamiamy Cię o nich e-mailem.
 
@@ -66,6 +66,17 @@ Używamy wyłącznie plików cookie niezbędnych do działania usługi. Nie ma �
 - Aplikacja przechowuje Twoje sejfy na telefonie w postaci zaszyfrowanej. Jeśli włączysz odblokowanie biometryczne, klucz, który je otwiera, jest chroniony przez bezpieczny sprzęt telefonu i nigdy nie opuszcza urządzenia.
 - Raporty awarii są wyłączone, dopóki nie włączysz ich w aplikacji. Po włączeniu trafiają do Sentry w regionie UE i zawierają wyłącznie kody błędów: bez zawartości sejfów, danych konta ani adresu IP.
 
+## Aplikacje na komputer
+
+- Zalogowanie w aplikacji na komputer tworzy token urządzenia dla Twojego konta. Przechowujemy nazwę komputera i platformę (macOS lub Windows) zgłaszane przez aplikację oraz czas ostatniego użycia tokenu. Token pozostaje w pęku kluczy (macOS) lub Menedżerze poświadczeń (Windows) na Twoim komputerze.
+- Każdy komputer możesz zobaczyć i wylogować w Ustawieniach, tak jak telefon.
+- Aplikacja przechowuje Twoje sejfy na komputerze w postaci zaszyfrowanej, tak jak przechowuje je serwer. Odszyfrowane nazwy i adresy potrzebne do wyszukiwania i autowpisywania istnieją tylko w pamięci operacyjnej, dopóki sejf jest odblokowany.
+- Jeśli włączysz odblokowanie przez Touch ID lub Windows Hello, klucz, który otwiera sejf, jest przechowywany w postaci zaszyfrowanej, a odblokować go może tylko Secure Enclave (macOS) lub Windows Hello (Windows) na tym komputerze.
+- Skopiowane sekrety są oznaczane jako poufne, więc Windows nie zapisuje ich w historii schowka ani w schowku w chmurze. Aplikacja usuwa je ze schowka po wybranym przez Ciebie czasie.
+- Raporty awarii są wyłączone, dopóki nie włączysz ich w aplikacji. Po włączeniu trafiają do Sentry w regionie UE i zawierają kody błędów, miejsce ich wystąpienia w kodzie aplikacji, wersję aplikacji i system operacyjny: bez zawartości sejfów, nazw, danych konta ani adresu IP.
+- **macOS:** aplikację publikujemy w serwisie GitHub (GitHub, Inc., spółka należąca do Microsoft). Pobranie aplikacji i sprawdzanie aktualizacji, krótko po uruchomieniu i co kilka godzin, to żądania do serwisu GitHub, który widzi Twój adres IP jak każda odwiedzana strona. Aktualizacje instalują się tylko wtedy, gdy o tym zdecydujesz.
+- **Windows:** aplikacja jest rozpowszechniana i aktualizowana przez Microsoft Store. Pobieranie, instalację i aktualizacje obsługuje Microsoft na podstawie własnych zasad zachowania poufności informacji. Ze sklepu otrzymujemy wyłącznie zbiorcze statystyki, bez danych osobowych.
+
 ## E-mail
 
 Wysyłamy Ci e-maile wyłącznie w sprawie konta i sejfów zespołowych, z których korzystasz: weryfikacja adresu, reset hasła, kody odsłaniania sekretów top, alerty bezpieczeństwa (np. logowanie z nowego urządzenia albo zmiana hasła, adresu e-mail, uwierzytelniania dwuskładnikowego, frazy dostępu lub kluczy dostępu), powiadomienia o usunięciu konta oraz powiadomienia o sejfach zespołowych. Żadnych newsletterów ani marketingu.
@@ -80,6 +91,7 @@ Aplikacja wysyła te e-maile przez SMTP za pośrednictwem seohost.pl, polskiego 
 - Sieć: cały ruch przechodzi przez Cloudflare, który chroni stronę przed atakami. Cloudflare przetwarza Twój adres IP i szczegóły żądań. Zawartość sejfów jest zaszyfrowana, zanim tam dotrze.
 - Monitoring: błędy i wolne żądania śledzimy za pomocą Laravel Nightwatch. W przypadku żądań zalogowanych użytkowników obejmuje to identyfikator konta, imię, adres e-mail i adres IP. Treść żądań i parametry zapytań są usuwane z rejestrowanych żądań.
 - Dostarczanie e-maili i powiadomień push: dostawcy wymienieni powyżej.
+- Rozpowszechnianie aplikacji: GitHub (aplikacja na macOS i jej aktualizacje) oraz Microsoft Store (aplikacja na Windows), jak opisano w sekcji [Aplikacje na komputer](#aplikacje-na-komputer).
 
 ## Czego nie robimy
 
@@ -103,7 +115,7 @@ Celowo nie możemy odzyskać Twoich sejfów. Jeśli zapomnisz frazę dostępu do
 
 ## Usuwanie konta
 
-Konto możesz usunąć w dowolnej chwili w Ustawieniach. Od razu zamrażamy konto i planujemy jego usunięcie za 7 dni. Przed zaplanowaną datą możesz anulować usunięcie, logując się. Usunięcie kasuje konto wraz z sejfami, sekretami, kluczami dostępu, tokenami urządzeń i aktywnością bezpieczeństwa oraz wylogowuje wszystkie urządzenia mobilne. Dopóki jesteś właścicielem sejfu zespołowego, do którego ktoś inny ma dostęp, przed zaplanowaniem usunięcia musisz przekazać jego własność lub usunąć sejf. Usunięcie konta kasuje sejfy zespołowe, których jesteś właścicielem i z których nikt inny nie korzysta, oraz odbiera Ci dostęp do sejfów zespołowych innych osób. Ich właściciele dostają powiadomienie, a ich zapisy o odebraniu dostępu zachowują Twoje imię i adres e-mail, jak opisano w sekcji [Sejfy zespołowe](#sejfy-zespołowe).
+Konto możesz usunąć w dowolnej chwili w Ustawieniach. Od razu zamrażamy konto i planujemy jego usunięcie za 7 dni. Przed zaplanowaną datą możesz anulować usunięcie, logując się. Usunięcie kasuje konto wraz z sejfami, sekretami, kluczami dostępu, tokenami urządzeń i aktywnością bezpieczeństwa oraz wylogowuje wszystkie telefony i komputery. Dopóki jesteś właścicielem sejfu zespołowego, do którego ktoś inny ma dostęp, przed zaplanowaniem usunięcia musisz przekazać jego własność lub usunąć sejf. Usunięcie konta kasuje sejfy zespołowe, których jesteś właścicielem i z których nikt inny nie korzysta, oraz odbiera Ci dostęp do sejfów zespołowych innych osób. Ich właściciele dostają powiadomienie, a ich zapisy o odebraniu dostępu zachowują Twoje imię i adres e-mail, jak opisano w sekcji [Sejfy zespołowe](#sejfy-zespołowe).
 
 [Jak działa usuwanie konta](/pl/legal/account-deletion)
 

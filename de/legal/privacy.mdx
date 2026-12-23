@@ -1,12 +1,12 @@
 ---
 title: "Datenschutzerklärung"
-description: "Wie murmurvault deine Daten auf der Website und in der Android-App verarbeitet."
-keywords: ["Datenschutz", "Datenspeicherung", "Android"]
+description: "Wie murmurvault deine Daten auf der Website, in der Android-App und in den Desktop-Apps verarbeitet."
+keywords: ["Datenschutz", "Datenspeicherung", "Android", "Desktop", "macOS", "Windows"]
 ---
 
-**Zuletzt aktualisiert: 24. November 2026**
+**Zuletzt aktualisiert: 23. Dezember 2026**
 
-Diese Erklärung gilt für die murmurvault-Website und die Android-App: was wir erheben, warum, wohin es geht und wie lange wir es speichern. murmurvault ist so gebaut, dass der Server nicht lesen kann, was du in deinen Tresoren speicherst – daher geht es auf dieser Seite vor allem um das Wenige, das er sieht.
+Diese Erklärung gilt für die murmurvault-Website, die Android-App und die Desktop-Apps für macOS und Windows: was wir erheben, warum, wohin es geht und wie lange wir es speichern. murmurvault ist so gebaut, dass der Server nicht lesen kann, was du in deinen Tresoren speicherst – daher geht es auf dieser Seite vor allem um das Wenige, das er sieht.
 
 - **Betreiber und Verantwortlicher für die Datenverarbeitung** Patryk Imioła, Poland
 - **Kontakt** [info@murmurvault.com](mailto:info@murmurvault.com)
@@ -42,7 +42,7 @@ Wer was sieht:
 
 ## Sicherheitsaktivität
 
-Damit du Missbrauch erkennen kannst, protokollieren wir Sicherheitsereignisse: Anmeldungen und fehlgeschlagene Anmeldungen, Änderungen an Passwort, E-Mail und Zwei-Faktor-Authentifizierung, Änderungen an Tresoren und Passkeys, geöffnete Freigabefenster, An- und Abmeldungen von Mobilgeräten, Anträge auf Kontolöschung sowie Änderungen an Team-Tresoren (erstellte und gelöschte Tresore, gesendete, zurückgezogene und angenommene Einladungen, bestätigter, geänderter und entfernter Zugriff, verlassene Tresore, Besitzübertragungen und Schlüsselrotationen).
+Damit du Missbrauch erkennen kannst, protokollieren wir Sicherheitsereignisse: Anmeldungen und fehlgeschlagene Anmeldungen, Änderungen an Passwort, E-Mail und Zwei-Faktor-Authentifizierung, Änderungen an Tresoren und Passkeys, geöffnete Freigabefenster, An- und Abmeldungen in den Apps auf Telefonen und Computern, Anträge auf Kontolöschung sowie Änderungen an Team-Tresoren (erstellte und gelöschte Tresore, gesendete, zurückgezogene und angenommene Einladungen, bestätigter, geänderter und entfernter Zugriff, verlassene Tresore, Besitzübertragungen und Schlüsselrotationen).
 
 Jedes Ereignis speichert die Uhrzeit, die IP-Adresse und den User-Agent des Browsers oder der App, dazu Details wie den betroffenen Tresor- oder Gerätenamen und bei einer E-Mail-Änderung die alte und neue Adresse. Ereignisse in Team-Tresoren speichern außerdem die E-Mail-Adresse der eingeladenen Person oder der Person, deren Zugriff sich geändert hat, und bei einer Besitzübertragung die Adressen beider Besitzer. Die Aktivität eines Besitzers kann also die E-Mail-Adressen der Personen enthalten, die er eingeladen oder verwaltet hat. Anhand dieser Einträge erkennen wir auch Anmeldungen von neuen Geräten und informieren dich per E-Mail.
 
@@ -66,6 +66,17 @@ Wir verwenden nur Cookies, die der Dienst zum Funktionieren braucht. Es gibt kei
 - Die App speichert deine Tresore verschlüsselt auf dem Telefon. Wenn du die biometrische Entsperrung aktivierst, wird der Schlüssel, der sie öffnet, von der sicheren Hardware des Telefons geschützt und verlässt das Gerät nie.
 - Absturzberichte sind aus, bis du sie in der App einschaltest. Dann gehen sie an Sentry in der EU-Region und enthalten nur Fehlercodes: keine Tresorinhalte, Kontodaten oder IP-Adresse.
 
+## Desktop-Apps
+
+- Bei der Anmeldung in der Desktop-App wird ein Geräte-Token für dein Konto erstellt. Wir speichern den Namen des Computers und die Plattform (macOS oder Windows), die die App meldet, und wann das Token zuletzt verwendet wurde. Das Token bleibt im Schlüsselbund (macOS) oder in der Anmeldeinformationsverwaltung (Windows) deines Computers.
+- Du kannst jeden Computer in den Einstellungen sehen und abmelden, wie ein Telefon.
+- Die App speichert deine Tresore verschlüsselt auf dem Computer, so wie der Server sie speichert. Die entschlüsselten Namen und Adressen, die sie für die Suche und Auto-Type braucht, liegen nur im Arbeitsspeicher, solange ein Tresor entsperrt ist.
+- Wenn du die Entsperrung mit Touch ID oder Windows Hello aktivierst, wird der Schlüssel, der einen Tresor öffnet, verschlüsselt gespeichert, und nur die Secure Enclave (macOS) oder Windows Hello (Windows) auf diesem Computer kann ihn entsperren.
+- Kopierte Geheimnisse werden als vertraulich markiert, sodass Windows sie nicht in den Zwischenablageverlauf oder die Cloud-Zwischenablage aufnimmt. Die App löscht sie nach der von dir gewählten Zeit aus der Zwischenablage.
+- Absturzberichte sind aus, bis du sie in der App einschaltest. Dann gehen sie an Sentry in der EU-Region und enthalten Fehlercodes, die Stelle im Code der App, an der sie aufgetreten sind, die App-Version und das Betriebssystem: keine Tresorinhalte, Namen, Kontodaten oder IP-Adresse.
+- **macOS:** Wir veröffentlichen die App auf GitHub (GitHub, Inc., ein Microsoft-Unternehmen). Der Download und die Suche nach Updates, kurz nach dem Start und alle paar Stunden, sind Anfragen an GitHub, das dabei deine IP-Adresse sieht wie jede Website, die du besuchst. Updates werden nur installiert, wenn du es möchtest.
+- **Windows:** Die App wird über den Microsoft Store verteilt und aktualisiert. Microsoft übernimmt Download, Installation und Updates nach seiner eigenen Datenschutzerklärung. Aus dem Store erhalten wir nur zusammengefasste Statistiken, keine personenbezogenen Daten.
+
 ## E-Mail
 
 Wir schreiben dir nur zu deinem Konto und den Team-Tresoren, die du nutzt: Adressbestätigung, Passwort-Zurücksetzung, Freigabecodes für Top-Geheimnisse, Sicherheitswarnungen (etwa bei einer Anmeldung von einem neuen Gerät oder einer Änderung an Passwort, E-Mail, Zwei-Faktor-Authentifizierung, Tresor-Passphrase oder Passkeys), Hinweise zur Kontolöschung und Hinweise zu Team-Tresoren. Keine Newsletter, kein Marketing.
@@ -80,6 +91,7 @@ Die App versendet diese E-Mails per SMTP über seohost.pl, einen polnischen Host
 - Netzwerk: Der gesamte Datenverkehr läuft über Cloudflare, das die Website vor Angriffen schützt. Cloudflare verarbeitet deine IP-Adresse und Anfragedetails. Tresorinhalte sind bereits verschlüsselt, bevor sie dort ankommen.
 - Monitoring: Wir überwachen den Dienst mit Laravel Nightwatch auf Fehler und langsame Anfragen. Bei angemeldeten Anfragen umfasst das deine Konto-ID, deinen Namen, deine E-Mail-Adresse und IP-Adresse. Anfrageinhalte und Query-Strings werden aus den erfassten Anfragen entfernt.
 - E-Mail-Zustellung und Push-Benachrichtigungen: die oben genannten Anbieter.
+- App-Verteilung: GitHub (die macOS-App und ihre Updates) und der Microsoft Store (die Windows-App), wie unter [Desktop-Apps](#desktop-apps) beschrieben.
 
 ## Was wir nicht tun
 
@@ -103,7 +115,7 @@ Wir können deine Tresore absichtlich nicht wiederherstellen. Wenn du die Passph
 
 ## Konto löschen
 
-Du kannst dein Konto jederzeit in den Einstellungen löschen. Wir frieren dein Konto sofort ein und planen die Löschung für 7 Tage später. Bis zum geplanten Datum kannst du die Löschung durch Anmelden abbrechen. Die Löschung entfernt dein Konto mit seinen Tresoren, Geheimnissen, Passkeys, Geräte-Tokens und Sicherheitsaktivitäten und meldet alle Mobilgeräte ab. Solange du einen Team-Tresor besitzt, auf den jemand anderes zugreifen kann, musst du den Besitz übertragen oder den Tresor löschen, bevor du die Löschung planen kannst. Die Löschung entfernt die Team-Tresore, die du besitzt und die sonst niemand nutzt, und deinen Zugriff auf Team-Tresore anderer. Deren Besitzer werden benachrichtigt, und ihre Aufzeichnungen über entzogenen Zugriff behalten deinen Namen und deine E-Mail-Adresse, wie unter [Team-Tresore](#team-tresore) beschrieben.
+Du kannst dein Konto jederzeit in den Einstellungen löschen. Wir frieren dein Konto sofort ein und planen die Löschung für 7 Tage später. Bis zum geplanten Datum kannst du die Löschung durch Anmelden abbrechen. Die Löschung entfernt dein Konto mit seinen Tresoren, Geheimnissen, Passkeys, Geräte-Tokens und Sicherheitsaktivitäten und meldet alle Telefone und Computer ab. Solange du einen Team-Tresor besitzt, auf den jemand anderes zugreifen kann, musst du den Besitz übertragen oder den Tresor löschen, bevor du die Löschung planen kannst. Die Löschung entfernt die Team-Tresore, die du besitzt und die sonst niemand nutzt, und deinen Zugriff auf Team-Tresore anderer. Deren Besitzer werden benachrichtigt, und ihre Aufzeichnungen über entzogenen Zugriff behalten deinen Namen und deine E-Mail-Adresse, wie unter [Team-Tresore](#team-tresore) beschrieben.
 
 [So funktioniert die Kontolöschung](/de/legal/account-deletion)
 

@@ -1,12 +1,12 @@
 ---
 title: "Privacy policy"
-description: "How murmurvault handles your data on the website and Android app."
-keywords: ["privacy", "data retention", "Android"]
+description: "How murmurvault handles your data on the website, the Android app and the desktop apps."
+keywords: ["privacy", "data retention", "Android", "desktop", "macOS", "Windows"]
 ---
 
-**Last updated: 24 November 2026**
+**Last updated: 23 December 2026**
 
-This policy covers the murmurvault website and Android app: what we collect, why, where it goes and how long we keep it. murmurvault is built so the server cannot read what you store in your vaults, so most of this page is about the little it can see.
+This policy covers the murmurvault website, the Android app and the desktop apps for macOS and Windows: what we collect, why, where it goes and how long we keep it. murmurvault is built so the server cannot read what you store in your vaults, so most of this page is about the little it can see.
 
 - **Operator and data controller** Patryk Imioła, Poland
 - **Contact** [info@murmurvault.com](mailto:info@murmurvault.com)
@@ -42,7 +42,7 @@ Who sees what:
 
 ## Security activity
 
-So you can spot misuse, we record security events: sign-ins and failed sign-ins, password, email and two-factor changes, vault and passkey changes, opened reveal windows, mobile device sign-ins and sign-outs, account deletion requests, and team vault changes (created and deleted vaults, invitations sent, cancelled and accepted, access confirmed, changed and removed, leaving a vault, ownership transfers and key rotations).
+So you can spot misuse, we record security events: sign-ins and failed sign-ins, password, email and two-factor changes, vault and passkey changes, opened reveal windows, app sign-ins and sign-outs on phones and computers, account deletion requests, and team vault changes (created and deleted vaults, invitations sent, cancelled and accepted, access confirmed, changed and removed, leaving a vault, ownership transfers and key rotations).
 
 Each event stores the time, the IP address and the browser or app user agent, plus details such as the vault or device name involved and, for an email change, the old and new address. Team vault events also store the email address of the person invited or whose access changed, and for an ownership transfer the addresses of both owners. So a team vault owner’s activity can contain the email addresses of the people they invited or managed. We also use these records to detect sign-ins from a new device and email you about them.
 
@@ -66,6 +66,17 @@ We only use cookies the service needs to work. There are no advertising, analyti
 - The app keeps your vaults on the phone in encrypted form. If you turn on biometric unlock, the key that opens them is protected by the phone’s secure hardware and never leaves the device.
 - Crash reports are off unless you turn them on in the app. When on, they go to Sentry in its EU region and contain error codes only: no vault contents, account details or IP address.
 
+## Desktop apps
+
+- Signing in to the desktop app creates a device token for your account. We store the computer’s name and platform (macOS or Windows) as the app reports them, and when the token was last used. The token stays in your computer’s keychain (macOS) or Credential Manager (Windows).
+- You can see and sign out each computer in Settings, like a phone.
+- The app keeps your vaults on the computer in encrypted form, as the server stores them. The decrypted names and addresses it needs for search and auto-type exist only in memory while a vault is unlocked.
+- If you turn on Touch ID or Windows Hello unlock, the key that opens a vault is stored encrypted, and only the Secure Enclave (macOS) or Windows Hello (Windows) on that computer can unlock it.
+- Copied secrets are marked as sensitive, so Windows keeps them out of clipboard history and the cloud clipboard. The app clears them after the time you choose.
+- Crash reports are off unless you turn them on in the app. When on, they go to Sentry in its EU region and contain error codes, where in the app’s code they happened, the app version and the operating system: no vault contents, names, account details or IP address.
+- **macOS:** we publish the app on GitHub (GitHub, Inc., a Microsoft company). Downloading the app and its update checks, shortly after it starts and every few hours, are requests to GitHub, which sees your IP address like any website you visit. Updates install only when you choose to.
+- **Windows:** the app is distributed and updated through the Microsoft Store. Microsoft handles the download, installation and updates under its own privacy statement. We get only aggregate statistics from the Store, no personal data.
+
 ## Email
 
 We email you only about your account and the team vaults you use: address verification, password resets, reveal codes for top secrets, security alerts (such as a new device signing in or a change to your password, email, two-factor authentication, vault passphrase or passkeys), account deletion notices, and team vault notices. No newsletters or marketing.
@@ -80,6 +91,7 @@ The app sends these emails over SMTP through seohost.pl, a Polish hosting provid
 - Network: all traffic passes through Cloudflare, which protects the site against attacks. Cloudflare processes your IP address and request details. Vault contents are already encrypted before they reach it.
 - Monitoring: we watch the service for errors and slow requests with Laravel Nightwatch. For signed-in requests this includes your account id, name, email address and IP address. Request contents and query strings are stripped from the requests it records.
 - Email delivery and push notifications: the providers named above.
+- App distribution: GitHub (the macOS app and its updates) and the Microsoft Store (the Windows app), as described under [Desktop apps](#desktop-apps).
 
 ## What we do not do
 
@@ -103,7 +115,7 @@ We cannot recover your vaults, by design. If you forget a vault’s passphrase a
 
 ## Deleting your account
 
-You can delete your account in Settings at any time. We freeze your account right away and schedule erasure for 7 days later. You can cancel by signing in before the scheduled date. Erasure removes your account with its vaults, secrets, passkeys, device tokens and security activity, and signs out every mobile device. While you own a team vault that someone else can access, you need to transfer ownership or delete the vault before you can schedule deletion. Erasure deletes the team vaults you own that nobody else uses and removes your access to other people’s team vaults. Their owners are notified, and their access-removal records keep your name and email address as described under [Team vaults](#team-vaults).
+You can delete your account in Settings at any time. We freeze your account right away and schedule erasure for 7 days later. You can cancel by signing in before the scheduled date. Erasure removes your account with its vaults, secrets, passkeys, device tokens and security activity, and signs out every phone and computer. While you own a team vault that someone else can access, you need to transfer ownership or delete the vault before you can schedule deletion. Erasure deletes the team vaults you own that nobody else uses and removes your access to other people’s team vaults. Their owners are notified, and their access-removal records keep your name and email address as described under [Team vaults](#team-vaults).
 
 [How account deletion works](/legal/account-deletion)
 
